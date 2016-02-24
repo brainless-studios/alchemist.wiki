@@ -12,12 +12,10 @@ Here is the typical entry point for an Alchemist application :
 		}
 	}
 
-That will launch an empty editor, with only built in components.
-
-From that point, you will have to feed Alchmist with three things : 
+That will launch an empty editor, with only built in components. From that point, you will have to feed Alchmist with three things : 
 
 * [components](#components)
-* processors
+* [processors](#processors)
 * a scene input listener for the preview time
 
 
@@ -74,4 +72,4 @@ Cons :
 If you respect the encouraged way, you will find components writting laborious. We plan to create a component editor ([#2](https://github.com/brainless-studios/alchemist/issues/2)) and help is welcomed.
 
 
-#Processors
+#processors
