@@ -8,13 +8,13 @@ Step 3 - in the root directory of your new project, you have a file named build.
 
         repositories {
             ... 
-            **maven { url "https://jitpack.io" }**
+            maven { url "https://jitpack.io" }
             ...
         }
 
         dependencies {
             ...
-            **compile 'com.github.brainless-studios:alchemist:-SNAPSHOT'**
+            compile 'com.github.brainless-studios:alchemist:-SNAPSHOT'
             ...
         }
 
