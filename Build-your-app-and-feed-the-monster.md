@@ -16,11 +16,15 @@ That will launch an empty editor, with only built in components.
 
 From that point, you will have to feed Alchmist with three things : 
 
- - components
- - processors
- - a scene input listener for the preview time
+* [components](#components)
+* processors
+* a scene input listener for the preview time
 
-#Components
+
+
+***
+
+#components
 These class are pure data with a very specific shape. Look at the [built-in Naming componnent](https://github.com/brainless-studios/alchemist/blob/master/src/main/java/model/ECS/builtInComponent/Naming.java#L1) : 
 
 	public class Naming implements EntityComponent {
