@@ -1,10 +1,12 @@
-Alchemist works as an API, but it is ran from your favorite IDE. It only needs to be added as a dependancy to your Java project. For this, Gradle makes things easy.
+Alchemist works as an API, but it is used as a library. This allow you to work in your favorite environnement and usual project structure.
 
-Step 1 - install the Gradle plugin : for [NetBeans](http://plugins.netbeans.org/plugin/44510/gradle-support), for [Eclipse](https://marketplace.eclipse.org/content/gradle-integration-eclipse-0), for [IntelliJ IDEA](https://www.jetbrains.com/idea/help/gradle.html), etc.
+Alchemist only needs to be added as a dependency to your Java 8 project. For this, Gradle makes things easy.
 
-Step 2 - create a new gradle project
+_Step 1_ - install the Gradle plugin : for [NetBeans](http://plugins.netbeans.org/plugin/44510/gradle-support), for [Eclipse](https://marketplace.eclipse.org/content/gradle-integration-eclipse-0), for [IntelliJ IDEA](https://www.jetbrains.com/idea/help/gradle.html), etc.
 
-Step 3 - in the root directory of your new project, you have a file named build.gradle. just add the two lines above : 
+_Step 2_ - create a new gradle project
+
+_Step 3_ - in the root directory of your new project, you have a file named build.gradle. just add the two lines above : 
 
         repositories {
             ... 
