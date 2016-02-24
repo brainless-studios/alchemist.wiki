@@ -46,11 +46,11 @@ These class are pure data with a very specific shape. Look at the [built-in Nami
 
 A component implements the EntityComponent interface and stores primitive and very standard values only (int, double, string, list, map...). It includes : 
 
- - a default constructor that is mandatory for Alchemist to create an empty version
- - a parametrized constructor that is mandatory for the component to be deserialized (with Jackson syntax)
+ - a default constructor, for Alchemist to create an empty version,
+ - a parametrized constructor, for the component to be deserialized using Jackson syntax,
  - getters for each field.
 
-In a future version, components will also include annotation to control their presentation in the inspector.
+In a future version, components will also include annotations to control their presentation in the inspector.
 
 It is allowed to store more complex data but since Alchemist don't know it, it won't be shown at edit time. For generic data like the built-in ColorData, Alchemist can be enhanced with specific PropertyEditor like [this one](https://github.com/brainless-studios/alchemist/blob/master/src/main/java/view/tab/inspector/customControl/propertyEditor/ColorDataEditor.java#L1) by pull request. For more project-centric data, you will be able to plug your own component editor to Alchemist (missing feature).
 
