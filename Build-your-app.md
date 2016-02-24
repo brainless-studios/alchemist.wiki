@@ -8,6 +8,6 @@ Here is the typical entry point for an Alchemist application :
 		
 		@Override
 		protected void onIntialize() {
-			
+			... your code here.
 		}
 	}
