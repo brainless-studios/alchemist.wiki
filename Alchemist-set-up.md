@@ -1,4 +1,4 @@
-Alchemist works as an API, but it is used as a library. This allow you to work in your favorite environnement and usual project structure.
+Alchemist works as an API, but it is used as a library. This allow you to work with your favorite environnement and usual project structure.
 
 Alchemist only needs to be added as a dependency to your Java 8 project. For this, Gradle makes things easy.
 
