@@ -6,7 +6,7 @@ _Step 1_ - install the Gradle plugin : for [NetBeans](http://plugins.netbeans.or
 
 _Step 2_ - create a new gradle project
 
-_Step 3_ - in the root directory of your new project, you have a file named build.gradle. just add the two lines above : 
+_Step 3_ - in the root directory of your new project, you have a file named build.gradle. Add the two lines above : 
 
         repositories {
             ... 
