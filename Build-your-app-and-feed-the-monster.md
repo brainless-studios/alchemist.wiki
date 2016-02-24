@@ -61,12 +61,13 @@ You may have noticed that component's fields are always _final_ in Alchemist. It
 Pros : 
  - the editor and the entity engine know every data change, because change a data means create a new component.
  - serialization is consistent, no clone is needed.
+
 Cons : 
  - some code may become uselessly heavy.
  - please tell me !
 
 ##note about future devloppements
-If you respect the encouraged way, you will find components writting laborious. We plan to create a component editor ([#2](https://github.com/brainless-studios/alchemist/issues/2))and help is welcomed.
+If you respect the encouraged way, you will find components writting laborious. We plan to create a component editor ([#2](https://github.com/brainless-studios/alchemist/issues/2)) and help is welcomed.
 
 
 #Processors
