@@ -2,9 +2,9 @@ Alchemist works as an API, but it is used as a library. This allow you to work w
 
 Alchemist only needs to be added as a dependency to your Java 8 project. For this, Gradle makes things easy.
 
- _first step :_ install your Gradle plugin : for [NetBeans](http://plugins.netbeans.org/plugin/44510/gradle-support), for [Eclipse](https://marketplace.eclipse.org/content/gradle-integration-eclipse-0), for [IntelliJ IDEA](https://www.jetbrains.com/idea/help/gradle.html), etc.
+* _**first step :**_ install your Gradle plugin : for [NetBeans](http://plugins.netbeans.org/plugin/44510/gradle-support), for [Eclipse](https://marketplace.eclipse.org/content/gradle-integration-eclipse-0), for [IntelliJ IDEA](https://www.jetbrains.com/idea/help/gradle.html), etc.
 
- _second step :_ clone this [empty project template](https://github.com/brainless-studios/alchemistProjectTemplate) ! Obviously, you might begin by forking it to your own github account.
+* _**second step :**_ clone this [empty project template](https://github.com/brainless-studios/alchemistProjectTemplate) ! Obviously, you might begin by forking it to your own github account.
 
 That's it. Alchmist is ready. Now it's time to [feed the monster](https://github.com/brainless-studios/alchemist/wiki/Build-your-app-and-feed-the-monster) !
 
