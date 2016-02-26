@@ -1,4 +1,4 @@
-Here is the typical entry point for an Alchemist application : 
+Here is the typical entry point of an Alchemist application : 
 
 	public class myApplication extends Alchemist {
 		
