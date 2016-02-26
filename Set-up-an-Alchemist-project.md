@@ -2,11 +2,11 @@ Alchemist works as an API, but it is used as a library. This allow you to work w
 
 Alchemist only needs to be added as a dependency to your Java 8 project. For this, Gradle makes things easy.
 
-First of all, you will need the Gradle plugin : for [NetBeans](http://plugins.netbeans.org/plugin/44510/gradle-support), for [Eclipse](https://marketplace.eclipse.org/content/gradle-integration-eclipse-0), for [IntelliJ IDEA](https://www.jetbrains.com/idea/help/gradle.html), etc.
+ _first step :_ install your Gradle plugin : for [NetBeans](http://plugins.netbeans.org/plugin/44510/gradle-support), for [Eclipse](https://marketplace.eclipse.org/content/gradle-integration-eclipse-0), for [IntelliJ IDEA](https://www.jetbrains.com/idea/help/gradle.html), etc.
 
-Then, clone this [empty project template](https://github.com/brainless-studios/alchemistProjectTemplate) ! Obviously, you might fork it to your own github account.
+ _second step :_ clone this [empty project template](https://github.com/brainless-studios/alchemistProjectTemplate) ! Obviously, you might begin by forking it to your own github account.
 
-Now it's time to [feed the monster](https://github.com/brainless-studios/alchemist/wiki/Build-your-app-and-feed-the-monster)
+That's it. Alchmist is ready. Now it's time to [feed the monster](https://github.com/brainless-studios/alchemist/wiki/Build-your-app-and-feed-the-monster) !
 
 >Since Alchemist is still under heavy developpement, you will have to call gradle refresh frenquently.
 
@@ -35,7 +35,7 @@ Now it's time to [feed the monster](https://github.com/brainless-studios/alchemi
             resolutionStrategy.cacheChangingModulesFor 0, 'seconds'
         }
 
- * Create an assets/data/blueprints empty directory in your project
+ * Create an assets/data/blueprints empty directory in your project (temporary issue [#6](https://github.com/brainless-studios/alchemist/issues/6))
 
  * Create a main class like this one
 
