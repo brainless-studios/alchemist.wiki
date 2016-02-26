@@ -4,4 +4,4 @@ These pages are writen to help you creating your video game project with Alchemi
 
 Have fun (and patience) !
 
-![Alchemist](http://www.hostingpics.net/viewer.php?id=823829f87cf6c3d0cf4be8f8c9b2a98f9338058ca85700.png)
+![Alchemist](http://s22.postimg.org/441jt21o1/f87cf6c3d0cf4be8f8c9b2a98f9338058ca85700.png)
