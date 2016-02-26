@@ -14,7 +14,7 @@ That's it. Alchmist is ready. Now it's time to [feed the monster](https://github
 
  * create a new gradle project,
 
- * in the root directory of your new project, you have a file named build.gradle. Add the two lines above : 
+ * in the root directory of your new project, you have a file named build.gradle. Include the those lines : 
 
         repositories {
             ... 
