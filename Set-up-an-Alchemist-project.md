@@ -6,7 +6,9 @@ First of all, you will need the Gradle plugin : for [NetBeans](http://plugins.ne
 
 Then, clone this [empty project template](https://github.com/brainless-studios/alchemistProjectTemplate) ! Obviously, you might fork it to your own github account.
 
-Since Alchemist is still under heavy developpement, you will have to call gradle refresh frenquently.
+Now it's time to [feed the monster](https://github.com/brainless-studios/alchemist/wiki/Build-your-app-and-feed-the-monster)
+
+>Since Alchemist is still under heavy developpement, you will have to call gradle refresh frenquently.
 
 #want to do it yourself?
 
@@ -48,7 +50,3 @@ Since Alchemist is still under heavy developpement, you will have to call gradle
 			... your code here.
 		}
 	}
-
-Finaly, refresh gradle dependancies by right clicking on your project -> gradle -> refresh... This last action is good to remember since it's the way to update your Alchemist to the latest version.
-
-Note that Alchemist has no release at the moment. We will update that wiki page when it will be ready for a release.
